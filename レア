@@ -1,0 +1,3 @@
+-- 自分のGistからラグチーを呼び出す
+local url = "https://gist.githubusercontent.com/ユーザー名/数字/raw/ragchee.lua"
+loadstring(game:HttpGet(url))()
